@@ -8,6 +8,6 @@
 
 <img src="habilidades.svg" alt="Habilidades: buena comunicación, resolución de problemas y agilidad con los resultados. Idiomas: castellano y valenciano nativos, inglés A2." width="100%">
 
-## Contacto
+<a href="https://www.linkedin.com/in/mario-l%C3%B3pez-khonphan-795317364/"><img src="contacto-linkedin.svg" alt="Ver mi perfil de LinkedIn" width="100%"></a>
 
-[LinkedIn](https://www.linkedin.com/in/mario-l%C3%B3pez-khonphan-795317364/) · [mariolopezk2007@gmail.com](mailto:mariolopezk2007@gmail.com)
+<a href="mailto:mariolopezk2007@gmail.com"><img src="contacto-correo.svg" alt="Escríbeme a mariolopezk2007@gmail.com" width="100%"></a>
